@@ -1,0 +1,24 @@
+<resources>
+    <item name="ai_scroll" type="id" />
+    <item name="ai_address" type="id" />
+    <item name="ai_key" type="id" />
+    <item name="ai_model" type="id" />
+    <item name="ai_workspace" type="id" />
+    <item name="ai_first" type="id" />
+    <item name="ai_last" type="id" />
+    <item name="ai_prompt" type="id" />
+    <string name="ai_model_count">已拉取 %1$d 个模型。</string>
+    <string name="ai_no_models">API 未返回可选模型，可手动填写模型 ID。</string>
+    <string name="ai_provider">%1$s · %3$s\n发送到 %2$s</string>
+    <string name="ai_unconfigured">请先在「API 设置」中保存密钥和模型。</string>
+    <string name="ai_range">共 %1$d 张，每次最多发送 %2$d 张或 %3$d MiB。</string>
+    <string name="ai_invalid_range">请选择 1 至 %1$d 之间的范围，每次最多 %2$d 张。</string>
+    <string name="ai_invalid_prompt">请输入消息，最多 %1$d 字符。</string>
+    <string name="chat_image_label">%1$s %2$d–%3$d</string>
+    <string name="chat_choose_image_label">图片 · %1$s</string>
+    <string name="chat_reply_title">%1$s · 第 %2$d 轮剧情解析</string>
+    <string name="chat_text_reply_title">第 %1$d 轮剧情解析</string>
+    <string name="chat_tag_destination">%1$s · 回复自动保存</string>
+    <string name="chat_diagram_number">流程图 %1$d</string>
+    <string name="chat_text_only">本对话只发送文字。</string>
+</resources>

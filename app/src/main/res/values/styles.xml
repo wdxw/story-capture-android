@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">对白截图</string>
+    <style name="BaseAppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#9C326C</item>
+        <item name="android:windowBackground">@color/capture_background</item>
+        <item name="android:statusBarColor">@color/capture_background</item>
+        <item name="android:navigationBarColor">@color/capture_icon_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="AppTheme" parent="@style/BaseAppTheme" />
+</resources>

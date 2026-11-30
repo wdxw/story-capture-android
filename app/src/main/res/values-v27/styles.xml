@@ -1,0 +1,6 @@
+<resources>
+    <style name="AppTheme" parent="@style/BaseAppTheme">
+        <item name="android:navigationBarColor">@color/capture_background</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

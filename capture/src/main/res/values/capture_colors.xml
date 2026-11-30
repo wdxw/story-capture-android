@@ -1,0 +1,11 @@
+<resources>
+    <color name="capture_background">#101916</color>
+    <color name="capture_panel">#1C2B25</color>
+    <color name="capture_border">#31463C</color>
+    <color name="capture_ink">#EFF7F2</color>
+    <color name="capture_muted">#B1C9BC</color>
+    <color name="capture_accent">#9BECCA</color>
+    <color name="capture_accent_ink">#0F3125</color>
+    <color name="capture_icon_background">#143D32</color>
+    <color name="capture_icon_ink">#AEF4D7</color>
+</resources>

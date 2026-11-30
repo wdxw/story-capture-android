@@ -1,0 +1,5 @@
+<resources>
+    <item name="journal_scroll" type="id" />
+    <item name="journal_title" type="id" />
+    <item name="journal_analysis" type="id" />
+</resources>

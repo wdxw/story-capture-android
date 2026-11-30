@@ -1,0 +1,12 @@
+<!-- The capture module references the default colors and picks up these app overrides. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="UnusedResources">
+    <color name="capture_background">#FFF0F6</color>
+    <color name="capture_panel">#FFFBFD</color>
+    <color name="capture_border">#E9BED3</color>
+    <color name="capture_ink">#432337</color>
+    <color name="capture_muted">#755066</color>
+    <color name="capture_accent">#F5BAD7</color>
+    <color name="capture_accent_ink">#572542</color>
+    <color name="capture_icon_background">#8C3E69</color>
+    <color name="capture_icon_ink">#FFDAEB</color>
+</resources>
